@@ -1,0 +1,19 @@
+# Only reviewed public artifacts belong in this repository.
+*
+!/.gitignore
+!/README.md
+!/METHODS.md
+!/FOLLOW-UP.md
+!/NEXT.md
+!/outcomes.svg
+!/verify.py
+!/results/
+!/results/benchmarks.csv
+!/results/cycles.csv
+!/results/follow-up.csv
+!/results/paired.csv
+!/results/replay.csv
+!/results/runs.csv
+!/results/sandbox.csv
+!/results/stress.csv
+!/results/timing.csv

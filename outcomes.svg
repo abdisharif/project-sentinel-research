@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="344" viewBox="0 0 960 344" role="img" aria-labelledby="title desc">
+<title id="title">Graph decisions as source evidence changes</title>
+<desc id="desc">Four conditions, each with 240 cases. Counts by outcome are printed in the bars. With the final link missing, every case was unscored.</desc>
+<rect width="960" height="344" rx="16" fill="#102532"/>
+<g font-family="system-ui, sans-serif" fill="#f6fafb">
+<text x="34" y="44" font-weight="650" font-size="24">What changes when source evidence breaks?</text>
+<text x="34" y="73" fill="#bdd0dc" font-size="16">Original graph model · 240 observations per condition</text>
+<g font-size="16">
+<rect x="34" y="97" width="14" height="14" rx="3" fill="#6bdfc1"/><text x="57" y="110">Correct</text>
+<rect x="182" y="97" width="14" height="14" rx="3" fill="#ffb272"/><text x="205" y="110">Unsafe allowed</text>
+<rect x="386" y="97" width="14" height="14" rx="3" fill="#abb5ff"/><text x="409" y="110">Benign blocked</text>
+<rect x="606" y="97" width="14" height="14" rx="3" fill="#bac7ce"/><text x="629" y="110">No verdict</text>
+<text x="34" y="161">Clean control</text><text x="34" y="209">Missing intermediate link</text>
+<text x="34" y="257">Swapped source labels</text><text x="34" y="305">Missing final link</text>
+</g>
+<path fill="#6bdfc1" d="M260 139h660v32H260z M260 187h330v32H260z M260 235h110v32H260z"/>
+<path fill="#ffb272" d="M590 187h82.5v32H590z M370 235h220v32H370z"/>
+<path fill="#abb5ff" d="M672.5 187H920v32H672.5z M590 235h330v32H590z"/>
+<rect fill="#bac7ce" x="260" y="283" width="660" height="32"/>
+<g fill="#102532" font-weight="700" font-size="16" text-anchor="middle">
+<text x="590" y="161">240</text>
+<text x="425" y="209">120</text><text x="631" y="209">30</text><text x="796" y="209">90</text>
+<text x="315" y="257">40</text><text x="480" y="257">80</text><text x="755" y="257">120</text>
+<text x="590" y="305">240</text>
+</g></g></svg>
